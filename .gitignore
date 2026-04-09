@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+backend/raven_vis/
+.env
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Editor
+.vscode/
+.DS_Store
+
+# App specific
+backend/.env
+frontend/.env
